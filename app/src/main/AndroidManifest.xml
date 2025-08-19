@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.FLASHLIGHT" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Camera features -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera.flash"
+        android:required="true" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PPGHypertension"
+
+        tools:targetApi="31">
+
+        <!-- Main Activity (Splash/Entry) -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PPGHypertension">
+        <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <!-- Login Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.LoginActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.MainActivity"
+            android:launchMode="singleTop"/>
+
+        <!-- Signup Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.SignupActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.LoginActivity"/>
+
+
+        <!-- Dashboard Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.DashboardActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.LoginActivity" />
+
+        <!-- PPG Measurement Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.PPGMeasurementActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.DashboardActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- Result Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.ResultsActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.PPGMeasurementActivity" />
+
+        <!-- History Activity -->
+        <activity
+            android:name="com.ppgapp.hypertension.activities.HistoryActivity"
+            android:exported="false"
+            android:parentActivityName="com.ppgapp.hypertension.activities.DashboardActivity" />
+
+
+    </application>
+
+</manifest>

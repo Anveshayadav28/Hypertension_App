@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Hypertension Classifier</string>
+    <string name="app_subtitle">AI-Powered Blood Pressure Monitoring</string>
+    <string name="version_info">Version 1.0</string>
+    <string name="loading">Initializing...</string>
+
+    <!-- Authentication -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to monitor your health</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+
+    <!-- Sign Up -->
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Join us for better health monitoring</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="create_account_btn">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="last_measurement">Last Measurement</string>
+    <string name="no_measurements">No measurements yet</string>
+    <string name="start_first_measurement">Take your first blood pressure measurement</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="view_history">View History</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+
+    <!-- PPG Measurement -->
+    <string name="blood_pressure_measurement">Blood Pressure Measurement</string>
+    <string name="measurement_instructions">Place your fingertip completely over the camera lens and press Start</string>
+    <string name="start_measurement">Start Measurement</string>
+    <string name="stop_measurement">Stop</string>
+    <string name="cancel">Cancel</string>
+    <string name="ready">Ready</string>
+    <string name="measuring">Measuring...</string>
+    <string name="processing">Processing...</string>
+    <string name="place_finger">Place Finger</string>
+    <string name="finger_detected">Finger Detected</string>
+    <string name="keep_still">Keep your finger still on the camera</string>
+
+    <!-- Results -->
+    <string name="measurement_results">Measurement Results</string>
+    <string name="blood_pressure_value">%1$d/%2$d mmHg</string>
+    <string name="heart_rate_value">%1$d bpm</string>
+    <string name="confidence_value">%1$d%% Confidence</string>
+    <string name="classification">Classification</string>
+    <string name="risk_level">Risk Level</string>
+    <string name="recommendations">Recommendations</string>
+    <string name="save_result">Save Result</string>
+    <string name="new_measurement">New Measurement</string>
+    <string name="share_result">Share Result</string>
+
+    <!-- Classifications -->
+    <string name="normotensive">Normotensive</string>
+    <string name="prehypertensive">Prehypertensive</string>
+    <string name="hypertensive">Hypertensive</string>
+    <string name="low_risk">Low Risk</string>
+    <string name="moderate_risk">Moderate Risk</string>
+    <string name="high_risk">High Risk</string>
+
+    <!-- History -->
+    <string name="measurement_history">Measurement History</string>
+    <string name="no_history">No measurements found</string>
+    <string name="measurement_count">%1$d measurements</string>
+    <string name="measurement_details">Measurement Details</string>
+
+    <!-- Errors and Messages -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_camera_permission">Camera permission is required for measurements</string>
+    <string name="error_measurement_failed">Measurement failed. Please try again.</string>
+    <string name="success_measurement_saved">Measurement saved successfully!</string>
+    <string name="success_account_created">Account created successfully!</string>
+
+    <!-- Recommendations -->
+    <string name="normal_bp_recommendation">Your blood pressure is in the normal range. Continue maintaining a healthy lifestyle with regular exercise and a balanced diet.</string>
+    <string name="prehypertension_recommendation">Your blood pressure is elevated. Consider lifestyle modifications such as reducing sodium intake, increasing physical activity, and managing stress. Consult your healthcare provider for personalized advice.</string>
+    <string name="hypertension_recommendation">Your blood pressure indicates hypertension. Please consult with a healthcare professional immediately for proper evaluation and treatment. Monitor your blood pressure regularly.</string>
+</resources>
